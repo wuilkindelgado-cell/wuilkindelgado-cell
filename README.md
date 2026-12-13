@@ -58,7 +58,7 @@ Del más reciente al más antiguo.
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-software-m.svg" />
-    <img src="./assets/tec-software.svg" alt="Software: JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Supabase, Vercel, Docker, NGINX, Cloudflare, Git, GitHub, GitHub Actions, Android Studio, Agentes de IA · Claude Code, Vitest, PWA, Mosquitto, Telegram Bot, ngrok, Genymotion" width="100%" />
+    <img src="./assets/tec-software.svg" alt="Software: JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Supabase, Vercel, Docker, NGINX, Cloudflare, Git, GitHub, GitHub Actions, Android Studio, Vitest, PWA, Mosquitto, Telegram Bot, ngrok, Genymotion" width="100%" />
   </picture>
 </p>
 

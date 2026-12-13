@@ -42,7 +42,7 @@ const CATS = [
     ["react", "React"], ["angular", "Angular"], ["electron", "Electron"], ["python", "Python"], ["fastapi", "FastAPI"],
     ["postgresql", "PostgreSQL"], ["supabase", "Supabase"], ["vercel", "Vercel"], ["docker", "Docker"], ["nginx", "NGINX"],
     ["cloudflare", "Cloudflare"], ["git", "Git"], ["github", "GitHub"], ["githubactions", "GitHub Actions"],
-    ["androidstudio", "Android Studio"], ["claude", "Agentes de IA · Claude Code"], ["vitest", "Vitest"], ["pwa", "PWA"],
+    ["androidstudio", "Android Studio"], ["vitest", "Vitest"], ["pwa", "PWA"],
     ["eclipsemosquitto", "Mosquitto"], ["telegram", "Telegram Bot"], ["ngrok", "ngrok"], ["@term", "Genymotion", "#FF6E00"],
   ]],
   ["embebidos", "Embebidos", [
