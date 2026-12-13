@@ -20,7 +20,7 @@ Estudiante de Ingeniería Mecatrónica en la UPN (Trujillo, Perú). Hago proyect
 
 ```text
 hardware   →  ESP32 · PIC · Arduino · Raspberry Pi · FPGA · PCB
-firmware   →  C/C++ · FreeRTOS · LVGL · RS485/Modbus · MQTT
+firmware   →  C/C++ · FreeRTOS · RS485/Modbus · MQTT
 software   →  Web · móvil · escritorio · APIs en Python
 ia         →  Agentes de IA · YOLO · OpenCV
 control    →  PID · MATLAB · PLC Siemens
@@ -46,11 +46,8 @@ Del más reciente al más antiguo.
 - **Vision Fresas** · nov 2026 · Detección del estado de maduración de fresas con YOLO11n.
 - [**Cruciverbum**](https://github.com/wuilkindelgado-cell/cruciverbum) · nov 2026 · Crucigrama instalable como app.
 - [**Bibliothèque Enchantée**](https://github.com/wuilkindelgado-cell/bibliotheque) · oct 2026 · Biblioteca personal para iPhone con sincronización.
-- **Tanque de agua** · sep 2026 · Control de bomba por nivel con sensores RS485 y dashboard web.
 - [**HydroSense**](https://github.com/wuilkindelgado-cell/Hydrosense) · jul 2026 · Monitoreo de un huerto hidropónico con servidor propio y alertas.
-- **Estación de viento** · 2026 · Pantalla ESP32-S3 que lee sensores por Modbus y guarda en SD.
 - **Balanza de hélices** · 2026 · Control de ángulo con PID ajustado en MATLAB.
-- **Micromouse** · 2026 · Robot que resuelve laberintos.
 - **Mini asistente** · Robot de escritorio con pantalla OLED, Bluetooth/Wi-Fi y app web.
 - **Centinela** · Proyecto de microcontroladores con PIC y placa diseñada en KiCad.
 - [**Mini Sistema Operativo**](https://github.com/wuilkindelgado-cell/MINISISTEMAOPERATIVO) · dic 2025 · Sistema operativo pequeño sobre FPGA.
@@ -83,7 +80,6 @@ Del más reciente al más antiguo.
   <img src="https://img.shields.io/badge/PIC%20%C2%B7%20MPLAB-C1272D?style=flat-square&logo=microchip&logoColor=white" alt="PIC · MPLAB" />
   <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO" />
   <img src="https://img.shields.io/badge/FreeRTOS-2E7D32?style=flat-square" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/LVGL-343839?style=flat-square" alt="LVGL" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
   <img src="https://img.shields.io/badge/RS485%20%2F%20Modbus%20RTU-455A64?style=flat-square" alt="RS485 / Modbus RTU" />
   <img src="https://img.shields.io/badge/OTA-607D8B?style=flat-square" alt="OTA" />
