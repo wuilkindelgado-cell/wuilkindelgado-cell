@@ -1,41 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
-  <title id="title">Terminal de Wuilkin Delgado</title>
-  <desc id="desc">Desarrollo aplicaciones, trabajo con bases de datos y construyo proyectos de electrónica.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">Wuilkin Delgado — de la idea al circuito</title>
+  <desc id="desc">Ilustración animada de un ingeniero sosteniendo un chip y sus conexiones electrónicas.</desc>
   <defs>
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#87eeb4" stroke-opacity=".045"/></pattern>
-    <clipPath id="c1"><rect class="line1" x="50" y="83" width="950" height="36"/></clipPath>
-    <clipPath id="c2"><rect class="line2" x="50" y="146" width="950" height="36"/></clipPath>
-    <clipPath id="c3"><rect class="line3" x="50" y="208" width="950" height="36"/></clipPath>
-    <clipPath id="c4"><rect class="line4" x="50" y="270" width="950" height="36"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111923"/><stop offset="1" stop-color="#0b1218"/></linearGradient>
+    <linearGradient id="silicon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c4544"/><stop offset="1" stop-color="#142c34"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cbe9e0" stroke-opacity=".035"/></pattern>
+    <clipPath id="chipclip"><rect x="852" y="96" width="220" height="220" rx="19"/></clipPath>
   </defs>
   <style>
-    .line1 { animation: type1 22s steps(48,end) infinite; }
-    .line2 { animation: type2 22s steps(55,end) infinite; }
-    .line3 { animation: type3 22s steps(55,end) infinite; }
-    .line4 { animation: type4 22s steps(55,end) infinite; }
-    .cursor { animation: blink 1s steps(1,end) infinite; }
-    @keyframes type1 { 0% { width:0 } 16%,96% { width:950px } 100% { width:0 } }
-    @keyframes type2 { 0%,17% { width:0 } 36%,96% { width:950px } 100% { width:0 } }
-    @keyframes type3 { 0%,37% { width:0 } 57%,96% { width:950px } 100% { width:0 } }
-    @keyframes type4 { 0%,58% { width:0 } 78%,96% { width:950px } 100% { width:0 } }
-    @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+    .signal { fill:none; stroke:#79e1b5; stroke-width:3; stroke-linecap:round; stroke-dasharray:14 150; animation:flow 4s linear infinite; }
+    .s2 { animation-delay:-1.4s; } .s3 { animation-delay:-2.7s; }
+    .node { animation:pulse 3s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+    .n2 { animation-delay:-1s; } .n3 { animation-delay:-2s; }
+    .chip { animation:float 5s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset:-164; } }
+    @keyframes pulse { 0%,100% { opacity:.45 } 50% { opacity:1 } }
+    @keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-4px) } }
   </style>
-  <rect x="1" y="1" width="1278" height="438" rx="13" fill="#0c1414" stroke="#24513d" stroke-width="2"/>
-  <rect x="2" y="2" width="1276" height="436" rx="12" fill="url(#scanlines)"/>
-  <path d="M1 48H1279" stroke="#24513d"/>
-  <circle cx="29" cy="25" r="5" fill="#ed6a5e"/><circle cx="48" cy="25" r="5" fill="#e4be54"/><circle cx="67" cy="25" r="5" fill="#61bd80"/>
-  <text x="92" y="31" fill="#77958a" font-family="Consolas, monospace" font-size="15">wuilkin@github: ~</text>
-  <g font-family="Consolas, 'Courier New', monospace" font-size="20">
-    <g clip-path="url(#c1)"><text x="50" y="107"><tspan fill="#46d989">$ wuilkin &gt; </tspan><tspan fill="#e2eee7">Hola, soy Wuilkin Delgado.</tspan></text></g>
-    <g clip-path="url(#c2)"><text x="50" y="170"><tspan fill="#46d989">$ desarrollo &gt; </tspan><tspan fill="#e2eee7">Creo aplicaciones web y de escritorio.</tspan></text></g>
-    <g clip-path="url(#c3)"><text x="50" y="232"><tspan fill="#46d989">$ datos &gt; </tspan><tspan fill="#e2eee7">Trabajo con Supabase, PostgreSQL y SQL.</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="50" y="294"><tspan fill="#46d989">$ electrónica &gt; </tspan><tspan fill="#e2eee7">Arduino, ESP32 y sistemas digitales.</tspan></text></g>
-    <text x="50" y="370" fill="#46d989">$ <tspan class="cursor">█</tspan></text>
+  <rect width="1280" height="440" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="440" rx="16" fill="url(#grid)"/>
+  <path d="M42 48h54M42 48v15M1238 392h-54M1238 392v-15" fill="none" stroke="#74d5aa" stroke-opacity=".55" stroke-width="2"/>
+  <text x="67" y="95" fill="#72d9a8" font-family="Consolas, monospace" font-size="15" letter-spacing="2">SOFTWARE / ELECTRÓNICA / DATOS</text>
+  <text x="64" y="166" fill="#eff7f3" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700">Wuilkin Delgado</text>
+  <text x="67" y="207" fill="#b8cbc5" font-family="Arial, Helvetica, sans-serif" font-size="22">De la idea al circuito.</text>
+  <path d="M67 244H440" stroke="#43645b" stroke-width="1"/>
+  <text x="67" y="282" fill="#9eb5ac" font-family="Consolas, monospace" font-size="16">Desarrollo aplicaciones y conecto</text>
+  <text x="67" y="310" fill="#9eb5ac" font-family="Consolas, monospace" font-size="16">software con el mundo físico.</text>
+  <text x="67" y="383" fill="#66887c" font-family="Consolas, monospace" font-size="14">@wuilkindelgado-cell</text>
+
+  <!-- An engineer, illustrated as a workbench portrait, holding the chip. -->
+  <path d="M510 440c10-73 48-117 115-128l75 4c45 14 68 50 75 124" fill="#253c49"/>
+  <path d="M573 440l22-103 41 25 43-25 25 103" fill="#395967"/>
+  <path d="M607 304v35c0 16 48 16 48 0v-35" fill="#b67859"/>
+  <path d="M576 208c0-61 30-92 72-92 45 0 67 35 64 90l-7 52c-6 34-34 58-61 58-30 0-57-24-64-58z" fill="#d39772"/>
+  <path d="M576 211c-13-55 7-103 64-106 47-2 76 31 73 83-15-7-28-19-34-32-19 25-57 31-98 31z" fill="#192b32"/>
+  <path d="M579 224h50m14 0h58m-72 0h14" stroke="#263b40" stroke-width="5" fill="none"/>
+  <rect x="584" y="210" width="42" height="28" rx="8" fill="none" stroke="#263b40" stroke-width="4"/>
+  <rect x="647" y="210" width="42" height="28" rx="8" fill="none" stroke="#263b40" stroke-width="4"/>
+  <path d="M627 270q19 12 37-1" stroke="#8f5846" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M692 354c30 1 54-4 77-19l50-35 24 24-50 48c-25 24-60 34-98 33" fill="#395967"/>
+  <path d="M804 305c10-9 22-18 34-21l22-7c9-2 14 5 8 11l-15 10 26-2c11-1 13 9 4 12l-33 11 23 1c9 1 9 10 0 12l-35 4c-12 1-25-3-34-9z" fill="#d39772" stroke="#b67859" stroke-width="2"/>
+
+  <!-- A symbolic silicon die: transistor-like gates and animated interconnects. -->
+  <g class="chip">
+    <rect x="842" y="86" width="240" height="240" rx="24" fill="#0a171c" stroke="#4d927b" stroke-width="3"/>
+    <g stroke="#769f8e" stroke-width="4" stroke-linecap="round"><path d="M873 86V72m36 14V72m36 14V72m36 14V72m36 14V72m36 14V72M873 340v-14m36 14v-14m36 14v-14m36 14v-14m36 14v-14m36 14v-14M842 116h-14m14 36h-14m14 36h-14m14 36h-14m14 36h-14m14 36h-14M1096 116h-14m14 36h-14m14 36h-14m14 36h-14m14 36h-14m14 36h-14"/></g>
+    <rect x="852" y="96" width="220" height="220" rx="19" fill="url(#silicon)"/>
+    <g clip-path="url(#chipclip)" fill="none" stroke="#4b8b73" stroke-width="2" opacity=".8">
+      <path d="M852 131h42l17 17h45l19-19h97M852 164h29l20 20h31l22-22h49l18 18h51M852 231h39l22-22h50l18 18h91M852 278h46l18-18h33l22 22h101"/>
+      <path d="M892 96v35m39-35v52m48-52v33m44-33v66M892 316v-38m55 38v-56m45 56v-34m41 34v-89"/>
+    </g>
+    <g stroke="#a2d8bc" stroke-width="2" fill="#214c40"><path d="M911 148h22v25h-22zM954 162h22v25h-22zM913 209h22v25h-22zM981 227h22v25h-22zM916 260h22v25h-22z"/><path d="M918 153v15m8-15v15m35-1v15m8-15v15m-49 32v15m8-15v15m60 3v15m8-15v15m-73 8v15m8-15v15"/></g>
+    <path class="signal" d="M852 131h42l17 17h45l19-19h97"/>
+    <path class="signal s2" d="M852 231h39l22-22h50l18 18h91"/>
+    <path class="signal s3" d="M852 278h46l18-18h33l22 22h101"/>
+    <g fill="#b4ffe0"><circle class="node" cx="911" cy="148" r="4"/><circle class="node n2" cx="954" cy="162" r="4"/><circle class="node n3" cx="981" cy="227" r="4"/><circle class="node n2" cx="916" cy="260" r="4"/></g>
   </g>
-  <g transform="translate(1040 123)" fill="none" stroke="#46d989" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
-    <rect x="30" y="30" width="92" height="92" rx="9" fill="#10241c"/>
-    <rect x="48" y="48" width="56" height="56" rx="4"/>
-    <path d="M46 17v13M76 17v13M106 17v13M46 122v13M76 122v13M106 122v13M17 46h13M17 76h13M17 106h13M122 46h13M122 76h13M122 106h13"/>
-    <path d="M63 68l-8 8 8 8M89 68l8 8-8 8M82 64l-12 24"/>
-  </g>
+  <text x="1098" y="375" fill="#6b9a86" font-family="Consolas, monospace" font-size="12">SILICIO → IDEAS</text>
 </svg>
