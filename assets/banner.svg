@@ -1,10 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="title description">
-  <title id="title">Wuilkin Delgado</title>
-  <desc id="description">Desarrollo de software, bases de datos y electrónica</desc>
-  <rect width="1280" height="280" rx="12" fill="#10151c"/>
-  <rect x="65" y="67" width="4" height="110" rx="2" fill="#6cbd93"/>
-  <text x="92" y="119" fill="#f0f3f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Wuilkin Delgado</text>
-  <text x="94" y="158" fill="#a7b2bd" font-family="Arial, Helvetica, sans-serif" font-size="21">Software · Bases de datos · Electrónica</text>
-  <line x1="94" y1="215" x2="1186" y2="215" stroke="#303b45"/>
-  <text x="94" y="245" fill="#81909d" font-family="Arial, Helvetica, sans-serif" font-size="15">@wuilkindelgado-cell</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal de Wuilkin Delgado</title>
+  <desc id="desc">Desarrollo aplicaciones, trabajo con bases de datos y construyo proyectos de electrónica.</desc>
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#87eeb4" stroke-opacity=".045"/></pattern>
+    <clipPath id="c1"><rect class="line1" x="50" y="83" width="950" height="36"/></clipPath>
+    <clipPath id="c2"><rect class="line2" x="50" y="146" width="950" height="36"/></clipPath>
+    <clipPath id="c3"><rect class="line3" x="50" y="208" width="950" height="36"/></clipPath>
+    <clipPath id="c4"><rect class="line4" x="50" y="270" width="950" height="36"/></clipPath>
+  </defs>
+  <style>
+    .line1 { animation: type1 22s steps(48,end) infinite; }
+    .line2 { animation: type2 22s steps(55,end) infinite; }
+    .line3 { animation: type3 22s steps(55,end) infinite; }
+    .line4 { animation: type4 22s steps(55,end) infinite; }
+    .cursor { animation: blink 1s steps(1,end) infinite; }
+    @keyframes type1 { 0% { width:0 } 16%,96% { width:950px } 100% { width:0 } }
+    @keyframes type2 { 0%,17% { width:0 } 36%,96% { width:950px } 100% { width:0 } }
+    @keyframes type3 { 0%,37% { width:0 } 57%,96% { width:950px } 100% { width:0 } }
+    @keyframes type4 { 0%,58% { width:0 } 78%,96% { width:950px } 100% { width:0 } }
+    @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+  </style>
+  <rect x="1" y="1" width="1278" height="438" rx="13" fill="#0c1414" stroke="#24513d" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="436" rx="12" fill="url(#scanlines)"/>
+  <path d="M1 48H1279" stroke="#24513d"/>
+  <circle cx="29" cy="25" r="5" fill="#ed6a5e"/><circle cx="48" cy="25" r="5" fill="#e4be54"/><circle cx="67" cy="25" r="5" fill="#61bd80"/>
+  <text x="92" y="31" fill="#77958a" font-family="Consolas, monospace" font-size="15">wuilkin@github: ~</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="20">
+    <g clip-path="url(#c1)"><text x="50" y="107"><tspan fill="#46d989">$ wuilkin &gt; </tspan><tspan fill="#e2eee7">Hola, soy Wuilkin Delgado.</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="50" y="170"><tspan fill="#46d989">$ desarrollo &gt; </tspan><tspan fill="#e2eee7">Creo aplicaciones web y de escritorio.</tspan></text></g>
+    <g clip-path="url(#c3)"><text x="50" y="232"><tspan fill="#46d989">$ datos &gt; </tspan><tspan fill="#e2eee7">Trabajo con Supabase, PostgreSQL y SQL.</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="50" y="294"><tspan fill="#46d989">$ electrónica &gt; </tspan><tspan fill="#e2eee7">Arduino, ESP32 y sistemas digitales.</tspan></text></g>
+    <text x="50" y="370" fill="#46d989">$ <tspan class="cursor">█</tspan></text>
+  </g>
+  <g transform="translate(1040 123)" fill="none" stroke="#46d989" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <rect x="30" y="30" width="92" height="92" rx="9" fill="#10241c"/>
+    <rect x="48" y="48" width="56" height="56" rx="4"/>
+    <path d="M46 17v13M76 17v13M106 17v13M46 122v13M76 122v13M106 122v13M17 46h13M17 76h13M17 106h13M122 46h13M122 76h13M122 106h13"/>
+    <path d="M63 68l-8 8 8 8M89 68l8 8-8 8M82 64l-12 24"/>
+  </g>
 </svg>
