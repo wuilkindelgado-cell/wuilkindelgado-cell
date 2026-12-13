@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
   <p>Desarrollador de soluciones IoT, software y hardware.</p>
-  <a href="https://makeagif.com/gif/strikesun-JfwF9D"><img src="https://i.makeagif.com/media/11-24-2021/JfwF9D.gif" width="640" alt="Jugada de Invoker en Dota 2" /></a>
-  <p><sub>Invoker · Dota 2 · GIF compartido en Make a GIF</sub></p>
+  <a href="https://giphy.com/gifs/dota-2-eg-ti5-11MICB2ZmzK036"><img src="https://media.giphy.com/media/11MICB2ZmzK036/giphy.gif" width="499" alt="Pelea de Dota 2 entre Evil Geniuses y CDEC en TI5" /></a>
+  <p><sub>Dota 2 · Evil Geniuses vs. CDEC · TI5 · GIF en GIPHY</sub></p>
 </div>
 
 <br />
