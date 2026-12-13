@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Wuilkin Delgado — crea, conecta, juega</title>
+  <desc id="desc">Banner de fantasía inspirado en videojuegos, con un chip y circuitos animados.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#17181c"/><stop offset=".55" stop-color="#11151a"/><stop offset="1" stop-color="#21191a"/></linearGradient>
+    <radialGradient id="ember"><stop stop-color="#da6542" stop-opacity=".24"/><stop offset="1" stop-color="#da6542" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e1bd83"/><stop offset=".5" stop-color="#9b704e"/><stop offset="1" stop-color="#e8c68f"/></linearGradient>
+    <linearGradient id="chip" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#244a43"/><stop offset="1" stop-color="#111e23"/></linearGradient>
+    <pattern id="lines" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".025"/></pattern>
+  </defs>
+  <style>
+    .spark { animation:flicker 3s ease-in-out infinite; } .s2 { animation-delay:-1s } .s3 { animation-delay:-2s }
+    .trace { fill:none; stroke:#e8ae65; stroke-width:2.5; stroke-linecap:round; stroke-dasharray:10 125; animation:signal 3.8s linear infinite; }
+    .t2 { animation-delay:-1.2s } .t3 { animation-delay:-2.4s }
+    @keyframes flicker { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+    @keyframes signal { to { stroke-dashoffset:-135 } }
+  </style>
+  <rect width="1280" height="420" rx="16" fill="url(#background)"/>
+  <rect width="1280" height="420" rx="16" fill="url(#lines)"/>
+  <ellipse cx="1010" cy="210" rx="320" ry="260" fill="url(#ember)"/>
+  <path d="M25 82V25h57M1255 338v57h-57" fill="none" stroke="#8e674c" stroke-width="2"/>
+  <path d="M69 72h76" stroke="#c7865a" stroke-width="3"/>
+  <text x="69" y="105" fill="#d5a67d" font-family="Georgia,serif" font-size="14" letter-spacing="3">SOFTWARE  /  ELECTRÓNICA  /  DATOS</text>
+  <text x="65" y="171" fill="#f0e9dc" font-family="Georgia,serif" font-size="55" font-weight="bold">Wuilkin Delgado</text>
+  <text x="69" y="212" fill="#c9bcb0" font-family="Arial,sans-serif" font-size="21">Construyo ideas. Conecto mundos.</text>
+  <path d="M69 246h410" stroke="#6b5142"/>
+  <text x="69" y="280" fill="#a99c92" font-family="Arial,sans-serif" font-size="16">Código, circuitos y un poco de estrategia.</text>
+  <rect x="69" y="317" width="167" height="33" rx="4" fill="#2c211e" stroke="#79513c"/>
+  <text x="84" y="339" fill="#e4bb93" font-family="Arial,sans-serif" font-size="14" font-weight="bold" letter-spacing="1">⚔  DOTA 2  /  GG</text>
+  <text x="69" y="389" fill="#806f64" font-family="Consolas,monospace" font-size="13">@wuilkindelgado-cell</text>
+
+  <!-- Original fantasy emblem with a silicon core. -->
+  <path d="M918 56l98-32 98 32 27 84-16 125-46 82-63 51-63-51-46-82-16-125z" fill="#15191c" stroke="#704d3c" stroke-width="3"/>
+  <path d="M932 69l84-28 84 28 23 74-15 116-41 73-51 42-51-42-41-73-15-116z" fill="#1a2223" stroke="url(#metal)" stroke-width="3"/>
+  <path d="M937 95l79-29 79 29-22 18-57-20-57 20z" fill="#604336"/>
+  <path d="M938 279l30 38 48 36 48-36 30-38-31 10-47 29-47-29z" fill="#624435"/>
+  <circle cx="1016" cy="200" r="105" fill="#b34d2c" opacity=".07"/>
+  <path d="M898 186h-82l-29-29h-70M900 217h-77l-32 32h-95M900 248h-46l-26 26h-54" fill="none" stroke="#785342" stroke-width="2"/>
+  <path class="trace" d="M717 157h70l29 29h82"/><path class="trace t2" d="M696 249h95l32-32h77"/><path class="trace t3" d="M774 274h54l26-26h46"/>
+  <g fill="#e6ae70"><circle class="spark" cx="717" cy="157" r="4"/><circle class="spark s2" cx="696" cy="249" r="4"/><circle class="spark s3" cx="774" cy="274" r="4"/></g>
+  <g stroke="#c29464" stroke-width="5" stroke-linecap="round"><path d="M963 126v-13m35 13v-13m36 13v-13m35 13v-13M963 287v-13m35 13v-13m36 13v-13m35 13v-13M942 147h-13m13 35h-13m13 36h-13m13 35h-13M1103 147h-13m13 35h-13m13 36h-13m13 35h-13"/></g>
+  <rect x="942" y="126" width="148" height="148" rx="13" fill="#101c1c" stroke="url(#metal)" stroke-width="3"/>
+  <rect x="955" y="139" width="122" height="122" rx="7" fill="url(#chip)" stroke="#4b7968"/>
+  <path d="M955 167h28l14 14h25l13-13h42M955 207h28l14-14h32l14 14h34M955 238h33l15-15h24l15 15h35" fill="none" stroke="#4f806a" stroke-width="2"/>
+  <path class="trace" d="M955 167h28l14 14h25l13-13h42"/><path class="trace t2" d="M955 207h28l14-14h32l14 14h34"/><path class="trace t3" d="M955 238h33l15-15h24l15 15h35"/>
+  <path d="M1001 201l-9 9 9 9m30-18 9 9-9 9m-9-23-11 28" fill="none" stroke="#e1c18b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="spark" cx="871" cy="100" r="2" fill="#edaa6b"/><circle class="spark s2" cx="1149" cy="106" r="3" fill="#edaa6b"/><circle class="spark s3" cx="1174" cy="298" r="2" fill="#edaa6b"/><circle class="spark s2" cx="875" cy="338" r="2" fill="#edaa6b"/>
+</svg>
