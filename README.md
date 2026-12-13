@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/banner.svg" width="100%" alt="Wuilkin Delgado — Creador de soluciones digitales y electrónicas" />
+  <img src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/banner.svg?v=2" width="100%" alt="Wuilkin Delgado — Software, bases de datos y electrónica" />
 </div>
 
 <br />
