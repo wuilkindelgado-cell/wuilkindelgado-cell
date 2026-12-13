@@ -1,0 +1,11 @@
+{
+  "name": "generador-tecnologias",
+  "private": true,
+  "description": "Genera las tarjetas SVG animadas de tecnologías del perfil.",
+  "scripts": { "build": "node gen.js ../assets" },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "opentype.js": "2.0.0",
+    "simple-icons": "16.37.0"
+  }
+}

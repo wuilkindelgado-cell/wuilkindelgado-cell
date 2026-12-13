@@ -55,81 +55,46 @@ Del más reciente al más antiguo.
 
 ## Tecnologías que uso
 
-### Software
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,react,angular,electron,py,fastapi,postgres,supabase,vercel,docker,nginx,cloudflare,git,github,githubactions,androidstudio&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Supabase, Vercel, Docker, Nginx, Cloudflare, Git, GitHub, GitHub Actions y Android Studio" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Agentes%20de%20IA%20%C2%B7%20Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Agentes de IA · Claude Code" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
-  <img src="https://img.shields.io/badge/Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="Mosquitto" />
-  <img src="https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
-  <img src="https://img.shields.io/badge/ngrok-1F1E37?style=flat-square&logo=ngrok&logoColor=white" alt="ngrok" />
-  <img src="https://img.shields.io/badge/Genymotion-FF6600?style=flat-square" alt="Genymotion" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-software-m.svg" />
+    <img src="./assets/tec-software.svg" alt="Software: JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Supabase, Vercel, Docker, NGINX, Cloudflare, Git, GitHub, GitHub Actions, Android Studio, Agentes de IA · Claude Code, Vitest, PWA, Mosquitto, Telegram Bot, ngrok, Genymotion" width="100%" />
+  </picture>
 </p>
 
-### Embebidos y firmware
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" alt="C, C++, Arduino y Raspberry Pi" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32%20%C2%B7%20S3%20%C2%B7%20C3-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32 · S3 · C3" />
-  <img src="https://img.shields.io/badge/PIC%20%C2%B7%20MPLAB-C1272D?style=flat-square&logo=microchip&logoColor=white" alt="PIC · MPLAB" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/FreeRTOS-2E7D32?style=flat-square" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/RS485%20%2F%20Modbus%20RTU-455A64?style=flat-square" alt="RS485 / Modbus RTU" />
-  <img src="https://img.shields.io/badge/OTA-607D8B?style=flat-square" alt="OTA" />
-  <img src="https://img.shields.io/badge/SIM808%20GSM%2FGPS-37474F?style=flat-square" alt="SIM808 GSM/GPS" />
-  <img src="https://img.shields.io/badge/FPGA%20Cyclone%20IV-0071C5?style=flat-square&logo=intel&logoColor=white" alt="FPGA Cyclone IV" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-embebidos-m.svg" />
+    <img src="./assets/tec-embebidos.svg" alt="Embebidos: C, C++, Arduino, Raspberry Pi, ESP32 · S3 · C3, PIC · MPLAB, PlatformIO, FreeRTOS, MQTT, RS485 / Modbus RTU, OTA, SIM808 GSM/GPS, FPGA Cyclone IV" width="100%" />
+  </picture>
 </p>
 
-### Diseño electrónico
-
 <p align="center">
-  <img src="https://img.shields.io/badge/EasyEDA-1765F4?style=flat-square&logo=easyeda&logoColor=white" alt="EasyEDA" />
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/Proteus-1F3A93?style=flat-square" alt="Proteus" />
-  <img src="https://img.shields.io/badge/PCB%20artesanal-795548?style=flat-square" alt="PCB artesanal" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-electronica-m.svg" />
+    <img src="./assets/tec-electronica.svg" alt="Diseño electrónico: EasyEDA, KiCad, Proteus, PCB artesanal" width="100%" />
+  </picture>
 </p>
 
-### CAD, CAM y manufactura
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=blender&theme=dark" alt="Blender" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Autodesk%20Inventor-FF6F00?style=flat-square&logo=autodesk&logoColor=white" alt="Autodesk Inventor" />
-  <img src="https://img.shields.io/badge/Impresi%C3%B3n%203D%20%C2%B7%20Bambu%20Lab-00AE42?style=flat-square&logo=bambulab&logoColor=white" alt="Impresión 3D · Bambu Lab" />
-  <img src="https://img.shields.io/badge/CNC%20Sinumerik%20808D-009999?style=flat-square&logo=siemens&logoColor=white" alt="CNC Sinumerik 808D" />
-  <img src="https://img.shields.io/badge/DWG%20TrueView-E51050?style=flat-square&logo=autodesk&logoColor=white" alt="DWG TrueView" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-cad-m.svg" />
+    <img src="./assets/tec-cad.svg" alt="CAD, CAM y manufactura: Autodesk Inventor, Blender, Impresión 3D · Bambu Lab, CNC Sinumerik 808D, DWG TrueView" width="100%" />
+  </picture>
 </p>
 
-### Automatización y control
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=matlab&theme=dark" alt="MATLAB" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/TIA%20Portal%20V17-009999?style=flat-square&logo=siemens&logoColor=white" alt="TIA Portal V17" />
-  <img src="https://img.shields.io/badge/S7--PLCSIM-009999?style=flat-square&logo=siemens&logoColor=white" alt="S7-PLCSIM" />
-  <img src="https://img.shields.io/badge/WinCC-009999?style=flat-square&logo=siemens&logoColor=white" alt="WinCC" />
-  <img src="https://img.shields.io/badge/FluidSIM-0066A1?style=flat-square" alt="FluidSIM" />
-  <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square" alt="LabVIEW" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-control-m.svg" />
+    <img src="./assets/tec-control.svg" alt="Automatización y control: MATLAB, TIA Portal V17, S7-PLCSIM, WinCC, FluidSIM, LabVIEW" width="100%" />
+  </picture>
 </p>
 
-### IA y visión artificial
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/YOLO11%20%C2%B7%20Ultralytics-111F68?style=flat-square" alt="YOLO11 · Ultralytics" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
-  <img src="https://img.shields.io/badge/Tkinter%20%2B%20PyInstaller-3776AB?style=flat-square&logo=python&logoColor=white" alt="Tkinter + PyInstaller" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-ia-m.svg" />
+    <img src="./assets/tec-ia.svg" alt="IA y visión: OpenCV, YOLO11 · Ultralytics, Kaggle, Tkinter + PyInstaller" width="100%" />
+  </picture>
 </p>
 
 ## Actividad
