@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
-  <p>Estudiante de Ingeniería Mecatrónica (UPN, Trujillo) · Sistemas embebidos, IoT, visión artificial y software.</p>
+  <p>Estudiante de Ingeniería Mecatrónica · Sistemas embebidos, IoT, visión artificial y software.</p>
   <a href="https://tenor.com/view/miracle-gh-love-liquid-dota2-gif-15860262"><img src="https://media1.tenor.com/m/rmUwA4ZE7_gAAAAC/miracle-gh.gif" width="420" alt="Miracle- y GH de Team Liquid riendo juntos" /></a>
   <p><sub>Dota 2 · Miracle- y GH (Team Liquid) · GIF en Tenor</sub></p>
 </div>
@@ -16,7 +16,7 @@
 
 ## `>_` Sobre mí
 
-Estudiante de Ingeniería Mecatrónica en la UPN (Trujillo, Perú). Hago proyectos de punta a punta: electrónica, firmware, servidor y app.
+Estudiante de Ingeniería Mecatrónica. Hago proyectos de punta a punta: electrónica, firmware, servidor y app.
 
 ```text
 hardware   →  ESP32 · PIC · Arduino · Raspberry Pi · FPGA · PCB
