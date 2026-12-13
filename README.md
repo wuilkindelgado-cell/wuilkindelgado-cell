@@ -27,9 +27,9 @@ principio   →  Aprender creando
 <p>Una serpiente recorre y se come los cuadritos de mis contribuciones en GitHub 🐍</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Serpiente animada recorriendo las contribuciones de GitHub" src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake.svg?v=2" />
+  <img width="100%" alt="Serpiente animada recorriendo las contribuciones de GitHub" src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg?v=2" />
 </picture>
 
 ## Proyectos destacados

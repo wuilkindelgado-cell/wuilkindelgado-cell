@@ -15,11 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
       - name: Generar la animación snake
-        run: node scripts/snake.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: Platane/snk@v3
+        with:
+          github_user_name: wuilkindelgado-cell
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Publicar la animación
         uses: crazy-max/ghaction-github-pages@v4
