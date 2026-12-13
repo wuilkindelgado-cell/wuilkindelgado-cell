@@ -52,7 +52,7 @@ const CATS = [
     ["intel", "FPGA Cyclone IV"],
   ]],
   ["electronica", "Diseño electrónico", [
-    ["easyeda", "EasyEDA"], ["kicad", "KiCad"], ["@chip", "Proteus", "#1E88E5"], ["@chip", "PCB artesanal", "#C9A227"],
+    ["easyeda", "EasyEDA"], ["kicad", "KiCad"], ["@chip", "Proteus", "#1E88E5"], ["intel", "Quartus · VHDL"],
   ]],
   ["cad", "CAD, CAM y manufactura", [
     ["autodesk", "Autodesk Inventor"], ["blender", "Blender"], ["bambulab", "Impresión 3D · Bambu Lab"],

@@ -72,7 +72,7 @@ Del más reciente al más antiguo.
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/tec-electronica-m.svg" />
-    <img src="./assets/tec-electronica.svg" alt="Diseño electrónico: EasyEDA, KiCad, Proteus, PCB artesanal" width="100%" />
+    <img src="./assets/tec-electronica.svg" alt="Diseño electrónico: EasyEDA, KiCad, Proteus, Quartus · VHDL" width="100%" />
   </picture>
 </p>
 
