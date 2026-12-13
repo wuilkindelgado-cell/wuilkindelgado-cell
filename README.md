@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
   <p>Estudiante de Ingeniería Mecatrónica · Sistemas embebidos, IoT, visión artificial y software.</p>
-  <a href="https://tenor.com/view/miracle-gh-love-liquid-dota2-gif-15860262"><img src="https://media1.tenor.com/m/rmUwA4ZE7_gAAAAC/miracle-gh.gif" width="420" alt="Miracle- y GH de Team Liquid riendo juntos" /></a>
-  <p><sub>Dota 2 · Miracle- y GH (Team Liquid) · GIF en Tenor</sub></p>
+  <a href="https://tenor.com/view/juggernaut2-dota2-juggernaut2omni-omnislash-gif-15897707"><img src="https://media1.tenor.com/m/DFQveR3-UrcAAAAC/juggernaut2-dota2.gif" width="460" alt="Dota 2: Juggernaut lanzando Omnislash" /></a>
+  <p><sub>Dota 2 · Juggernaut · Omnislash · GIF en Tenor</sub></p>
 </div>
 
 <br />
