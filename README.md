@@ -22,7 +22,7 @@ Estudiante de Ingeniería Mecatrónica en la UPN (Trujillo, Perú). Hago proyect
 hardware   →  ESP32 · PIC · Arduino · Raspberry Pi · FPGA · PCB
 firmware   →  C/C++ · FreeRTOS · LVGL · RS485/Modbus · MQTT
 software   →  Web · móvil · escritorio · APIs en Python
-ia         →  YOLO · OpenCV
+ia         →  Agentes de IA · YOLO · OpenCV
 control    →  PID · MATLAB · PLC Siemens
 ```
 
@@ -40,6 +40,7 @@ control    →  PID · MATLAB · PLC Siemens
 
 Del más reciente al más antiguo.
 
+- **Despacho jurídico** · dic 2026 · Oficina virtual en 3D con agentes de IA especializados en derecho peruano y agenda de plazos con alertas. En desarrollo.
 - **GodsonAI** · dic 2026 · Asistente en Windows que ejecuta tareas preparadas por IA: archivos, Office, firmware y puerto serie.
 - [**Delga Panel**](https://github.com/wuilkindelgado-cell/delga-panel) · dic 2026 · Panel de métricas de YouTube y TikTok con datos cifrados y actualización automática.
 - **Vision Fresas** · nov 2026 · Detección del estado de maduración de fresas con YOLO11n.
@@ -60,9 +61,11 @@ Del más reciente al más antiguo.
 ### Software
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,react,angular,electron,py,fastapi,postgres,docker,nginx,cloudflare,git,github,githubactions,androidstudio&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Docker, Nginx, Cloudflare, Git, GitHub, GitHub Actions y Android Studio" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,react,angular,electron,py,fastapi,postgres,supabase,vercel,docker,nginx,cloudflare,git,github,githubactions,androidstudio&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, Node.js, React, Angular, Electron, Python, FastAPI, PostgreSQL, Supabase, Vercel, Docker, Nginx, Cloudflare, Git, GitHub, GitHub Actions y Android Studio" />
 </p>
 <p align="center">
+  <img src="https://img.shields.io/badge/Agentes%20de%20IA%20%C2%B7%20Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Agentes de IA · Claude Code" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
   <img src="https://img.shields.io/badge/Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="Mosquitto" />
   <img src="https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
