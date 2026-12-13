@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
   <p>Desarrollo de software · Bases de datos · Electrónica</p>
-  <a href="https://giphy.com/gifs/prodigi-am-p3i1uhy6QLhueCoDzu"><img src="https://media.giphy.com/media/p3i1uhy6QLhueCoDzu/giphy.gif" width="720" alt="Gameplay de Dota 2" /></a>
-  <p><sub>Dota 2 · GIF de Prodigi en GIPHY</sub></p>
+  <a href="https://makeagif.com/gif/strikesun-JfwF9D"><img src="https://i.makeagif.com/media/11-24-2021/JfwF9D.gif" width="640" alt="Jugada de Invoker en Dota 2" /></a>
+  <p><sub>Invoker · Dota 2 · GIF compartido en Make a GIF</sub></p>
 </div>
 
 <br />
