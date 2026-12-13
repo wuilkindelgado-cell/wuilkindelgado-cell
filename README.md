@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
   <p>Desarrollo de software · Bases de datos · Electrónica</p>
-  <a href="https://tenor.com/view/marci-dota-2-io-wisp-farm-creeps-gif-8250991379552991011"><img src="https://media1.tenor.com/m/coFo8a8Q9yMAAAAC/marci-dota-2.gif" width="720" alt="Marci en una partida de Dota 2" /></a>
-  <p><sub>Una partida de Dota 2 · GIF de Tenor</sub></p>
+  <a href="https://giphy.com/gifs/prodigi-am-p3i1uhy6QLhueCoDzu"><img src="https://media.giphy.com/media/p3i1uhy6QLhueCoDzu/giphy.gif" width="720" alt="Gameplay de Dota 2" /></a>
+  <p><sub>Dota 2 · GIF de Prodigi en GIPHY</sub></p>
 </div>
 
 <br />
