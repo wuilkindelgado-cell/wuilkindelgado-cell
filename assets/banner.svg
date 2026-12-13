@@ -1,0 +1,40 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Wuilkin Delgado</title>
+  <desc id="desc">Creador de soluciones digitales y electrónicas</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/>
+      <stop offset="0.5" stop-color="#171E35"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="180" y1="220" x2="1040" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9A7BFF"/>
+      <stop offset="0.5" stop-color="#62D4FF"/>
+      <stop offset="1" stop-color="#68F0B7"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#grid)"/>
+  <circle cx="1055" cy="95" r="145" fill="#695BFF" fill-opacity=".10"/>
+  <circle cx="1120" cy="280" r="95" fill="#42D9FF" fill-opacity=".08"/>
+  <path d="M65 283H322L382 223H565L637 151H877L939 90H1209" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M65 283H322L382 223H565L637 151H877L939 90H1209" stroke="#D8F6FF" stroke-opacity=".88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0D1117" stroke="url(#accent)" stroke-width="3">
+    <circle cx="322" cy="283" r="7"/><circle cx="382" cy="223" r="7"/><circle cx="565" cy="223" r="7"/><circle cx="637" cy="151" r="7"/><circle cx="877" cy="151" r="7"/><circle cx="939" cy="90" r="7"/>
+  </g>
+  <text x="65" y="104" fill="#8B8CFF" font-family="monospace" font-size="18" font-weight="700" letter-spacing="3">HELLO, WORLD_</text>
+  <text x="65" y="172" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Wuilkin Delgado</text>
+  <text x="68" y="213" fill="#B8C5D1" font-family="Arial, Helvetica, sans-serif" font-size="22">Software · Electrónica · Ideas que cobran vida</text>
+  <g transform="translate(1010 112)">
+    <rect width="172" height="55" rx="27.5" fill="#101827" stroke="#92A1FF" stroke-opacity=".45"/>
+    <circle cx="30" cy="27.5" r="8" fill="#68F0B7"/>
+    <text x="52" y="33" fill="#DCE7F4" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">BUILDING</text>
+  </g>
+</svg>
