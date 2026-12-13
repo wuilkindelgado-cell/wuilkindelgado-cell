@@ -16,19 +16,14 @@
 
 ## `>_` Sobre mí
 
-Soy estudiante de **Ingeniería Mecatrónica** en la Universidad Privada del Norte (Trujillo, Perú) y desarrollo soluciones completas de punta a punta: diseño la electrónica, escribo el firmware, monto el servidor y construyo la app o el dashboard con el que la gente lo usa.
-
-He trabajado en **IoT y telemetría** (nodos ESP32 que reportan por WiFi, RS485/Modbus y MQTT), en **visión artificial** (detección y clasificación con YOLO y OpenCV), en **teoría de control** (controladores PID ajustados en MATLAB), en **robótica** (un micromouse que resuelve laberintos) y en **lógica digital** (un mini sistema operativo sobre FPGA). Del lado del software hago apps web, móviles y de escritorio, APIs con Python y bases de datos, y automatizo procesos con GitHub Actions.
-
-Me gusta construir herramientas propias para trabajar mejor, como **GodsonAI**, un asistente que ejecuta en mi PC las tareas que le prepara una IA: archivos, Office, compilación de firmware y puerto serie.
+Estudiante de Ingeniería Mecatrónica en la UPN (Trujillo, Perú). Hago proyectos de punta a punta: electrónica, firmware, servidor y app.
 
 ```text
-hardware    →  ESP32 · Arduino · Raspberry Pi · FPGA · diseño de PCB (EasyEDA, KiCad)
-firmware    →  C/C++ · FreeRTOS · LVGL · RS485/Modbus · MQTT
-software    →  Web · móvil · escritorio · APIs en Python · bases de datos
-ia          →  Visión artificial con YOLO y OpenCV
-control     →  PID · MATLAB
-principio   →  Aprender creando
+hardware   →  ESP32 · Arduino · Raspberry Pi · FPGA · PCB
+firmware   →  C/C++ · FreeRTOS · LVGL · RS485/Modbus · MQTT
+software   →  Web · móvil · escritorio · APIs en Python
+ia         →  YOLO · OpenCV
+control    →  PID · MATLAB
 ```
 
 ## Mi actividad, en movimiento
@@ -45,20 +40,18 @@ principio   →  Aprender creando
 
 Del más reciente al más antiguo.
 
-| Fecha | Proyecto | Qué es | Tecnologías |
-|---|---|---|---|
-| Dic 2026 | **GodsonAI** | Asistente en mi PC con Windows que ejecuta las acciones que le prepara una IA: archivos, Office, compilar firmware, puerto serie y listas de materiales. | Python · Windows · ESP32 |
-| Dic 2026 | [**Delga Panel**](https://github.com/wuilkindelgado-cell/delga-panel) | Panel instalable con las métricas de mis canales de YouTube y TikTok; los datos se guardan cifrados y se actualizan solos. | JavaScript · Python · GitHub Actions · Web Push |
-| Nov 2026 | **Vision Fresas** | App de escritorio que detecta fresas y su estado de maduración en imágenes o cámara. | Python · YOLO11n · OpenCV · Tkinter · PyInstaller |
-| Nov 2026 | [**Cruciverbum**](https://github.com/wuilkindelgado-cell/cruciverbum) | Crucigrama interactivo instalable como app. | JavaScript · PWA |
-| Oct 2026 | [**Bibliothèque Enchantée**](https://github.com/wuilkindelgado-cell/bibliotheque) | Biblioteca personal instalable pensada para iPhone, con sincronización. | JavaScript · PWA · API de GitHub |
-| Sep 2026 | **Automatización de tanque de agua** · en desarrollo | Control de bomba por nivel con sensores ultrasónicos RS485, sensor de corriente y dashboard web. | ESP32 · RS485 · Angular |
-| Jul 2026 | [**HydroSense**](https://github.com/wuilkindelgado-cell/Hydrosense) | Monitoreo de un huerto hidropónico con servidor propio, dashboard web y alertas por Telegram. | Raspberry Pi · MQTT · FastAPI · OpenCV · Chart.js |
-| 2026 | **Estación de viento** | Firmware para una pantalla ESP32-S3 que lee sensores por RS485/Modbus, muestra los datos y los guarda en SD. | ESP32-S3 · LVGL · FreeRTOS · MQTT |
-| 2026 | **Balanza de hélices** | Control de ángulo de un balancín con hélice y PID ajustado en MATLAB. | ESP32 · MPU6050 · MATLAB |
-| 2026 | **Micromouse** | Robot que resuelve laberintos con una máquina de estados. | ESP32 |
-| Dic 2025 | [**Mini Sistema Operativo**](https://github.com/wuilkindelgado-cell/MINISISTEMAOPERATIVO) | Sistema operativo pequeño y funcional sobre FPGA. | FPGA Cyclone IV |
-| Oct 2025 | [**Librerías Wuilkin**](https://github.com/wuilkindelgado-cell/LibreriasWuilkin) | Librerías propias para Arduino. | C++ · Arduino |
+- **GodsonAI** · dic 2026 · Asistente en Windows que ejecuta tareas preparadas por IA: archivos, Office, firmware y puerto serie.
+- [**Delga Panel**](https://github.com/wuilkindelgado-cell/delga-panel) · dic 2026 · Panel de métricas de YouTube y TikTok con datos cifrados y actualización automática.
+- **Vision Fresas** · nov 2026 · Detección del estado de maduración de fresas con YOLO11n.
+- [**Cruciverbum**](https://github.com/wuilkindelgado-cell/cruciverbum) · nov 2026 · Crucigrama instalable como app.
+- [**Bibliothèque Enchantée**](https://github.com/wuilkindelgado-cell/bibliotheque) · oct 2026 · Biblioteca personal para iPhone con sincronización.
+- **Tanque de agua** · sep 2026 · Control de bomba por nivel con sensores RS485 y dashboard web.
+- [**HydroSense**](https://github.com/wuilkindelgado-cell/Hydrosense) · jul 2026 · Monitoreo de un huerto hidropónico con servidor propio y alertas.
+- **Estación de viento** · 2026 · Pantalla ESP32-S3 que lee sensores por Modbus y guarda en SD.
+- **Balanza de hélices** · 2026 · Control de ángulo con PID ajustado en MATLAB.
+- **Micromouse** · 2026 · Robot que resuelve laberintos.
+- [**Mini Sistema Operativo**](https://github.com/wuilkindelgado-cell/MINISISTEMAOPERATIVO) · dic 2025 · Sistema operativo pequeño sobre FPGA.
+- [**Librerías Wuilkin**](https://github.com/wuilkindelgado-cell/LibreriasWuilkin) · oct 2025 · Librerías propias para Arduino.
 
 ## Tecnologías que uso
 
