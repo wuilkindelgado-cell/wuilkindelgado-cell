@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Wuilkin Delgado</h1>
   <p>Estudiante de Ingeniería Mecatrónica · Sistemas embebidos, IoT, visión artificial y software.</p>
-  <a href="https://tenor.com/view/juggernaut2-dota2-juggernaut2omni-omnislash-gif-15897707"><img src="https://media.tenor.com/DFQveR3-UrcAAAAd/juggernaut2-dota2.gif" width="480" alt="Dota 2: Juggernaut lanzando Omnislash" /></a>
-  <p><sub>Dota 2 · Juggernaut · Omnislash · GIF en Tenor</sub></p>
+  <a href="https://giphy.com/gifs/dota-2-eg-ti5-11MICB2ZmzK036"><img src="https://i.giphy.com/11MICB2ZmzK036.gif" width="500" alt="Dota 2: pelea de equipos entre EG y CDEC en The International 2015" /></a>
+  <p><sub>Dota 2 · EG vs CDEC, The International 2015 · GIF en GIPHY</sub></p>
 </div>
 
 <br />
