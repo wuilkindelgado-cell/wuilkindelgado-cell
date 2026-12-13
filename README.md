@@ -43,7 +43,7 @@ Del más reciente al más antiguo.
 - **Despacho jurídico** · dic 2026 · Oficina virtual en 3D con agentes de IA especializados en derecho peruano y agenda de plazos con alertas. En desarrollo.
 - **GodsonAI** · dic 2026 · Asistente en Windows que ejecuta tareas preparadas por IA: archivos, Office, firmware y puerto serie.
 - [**Delga Panel**](https://github.com/wuilkindelgado-cell/delga-panel) · dic 2026 · Panel de métricas de YouTube y TikTok con datos cifrados y actualización automática.
-- **Vision Fresas** · nov 2026 · Detección del estado de maduración de fresas con YOLO11n.
+- [**Vision Fresas**](https://github.com/wuilkindelgado-cell/vision-fresas) · nov 2026 · Detección del estado de maduración de fresas con YOLO11n.
 - [**Cruciverbum**](https://github.com/wuilkindelgado-cell/cruciverbum) · nov 2026 · Crucigrama instalable como app.
 - [**Bibliothèque Enchantée**](https://github.com/wuilkindelgado-cell/bibliotheque) · oct 2026 · Biblioteca personal para iPhone con sincronización.
 - [**HydroSense**](https://github.com/wuilkindelgado-cell/Hydrosense) · jul 2026 · Monitoreo de un huerto hidropónico con servidor propio y alertas.
