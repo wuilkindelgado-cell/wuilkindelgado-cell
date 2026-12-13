@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/banner.svg?v=4" width="100%" alt="Wuilkin Delgado: ilustración animada de un ingeniero sosteniendo un chip" />
+  <img src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/main/assets/banner-silicio.svg" width="100%" alt="Wuilkin Delgado: ilustración animada de un ingeniero sosteniendo un chip" />
 </div>
 
 <br />
