@@ -8,7 +8,7 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/wuilkindelgado-cell?tab=repositories"><img src="https://img.shields.io/badge/Explorar_proyectos-171B24?style=for-the-badge&logo=github&logoColor=white" alt="Explorar proyectos" /></a>
+  <a href="#portafolio"><img src="https://img.shields.io/badge/Explorar_proyectos-171B24?style=for-the-badge&logo=github&logoColor=white" alt="Explorar proyectos" /></a>
   <a href="mailto:wuilkindelgado@gmail.com"><img src="https://img.shields.io/badge/Contacto-5B5BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contacto por correo" /></a>
 </div>
 
