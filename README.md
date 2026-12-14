@@ -26,6 +26,14 @@ ia         →  Agentes de IA · YOLO · OpenCV
 control    →  PID · MATLAB · PLC Siemens
 ```
 
+## Mi actividad, en movimiento
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake.svg?v=2" />
+  <img width="100%" alt="Serpiente animada recorriendo las contribuciones de GitHub" src="https://raw.githubusercontent.com/wuilkindelgado-cell/wuilkindelgado-cell/output/github-contribution-grid-snake-dark.svg?v=2" />
+</picture>
+
 ## Portafolio
 
 Del más reciente al más antiguo.
